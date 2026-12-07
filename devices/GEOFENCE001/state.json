@@ -1,6 +1,6 @@
 {
  "sos": false,
- "updated": 1796622560,
+ "updated": 1796622702,
  "events": [
   {
    "ts": 1786553864,
@@ -274,7 +274,7 @@
   "sats": 0,
   "inFence": false,
   "dist": 0.0,
-  "ts": 1796622560,
+  "ts": 1796622702,
   "sos": false
  },
  "fenceAck": {
